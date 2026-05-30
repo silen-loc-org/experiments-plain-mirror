@@ -4,3 +4,35 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+egui = "0.34.3"
+
+[dependencies.egui_code_editor]
+version = "0.2"
+default-features = false
+
+[dependencies.colorful]
+version = "0.2.2"
+
+
+[dependencies.eframe]
+version = "0.34.1"
+features = [
+  "default",
+  "persistence"
+]
+
+[dependencies.log]
+version = "0.4"
+
+
+[dependencies.egui_extras]
+version = "0.34.3"
+features = ["default", "image"]
+
+[dependencies.serde]
+version = "1.0.219"
+features = ["derive"]
+
+[dependencies.env_logger]
+version = "0.11"
+features = ["auto-color", "humantime"]
